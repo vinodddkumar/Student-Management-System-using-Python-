@@ -1,2 +1,11 @@
-# Student-Management-System-using-Python-
-A simple Python-based, menu-driven Student Management System that allows users to add, view, and search student records using basic Python concepts like lists, dictionaries, and functions.
+# Student Management System (Python)
+
+A simple menu-driven Python program to manage student records.
+
+## Features
+- Add student
+- View students
+- Search student
+
+## How to Run
+python student_management.py
